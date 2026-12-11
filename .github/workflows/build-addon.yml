@@ -258,6 +258,8 @@ jobs:
             io.hass.type=app
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
           build-args: ${{ (matrix.build_from != '' && format('BUILD_FROM={0}', matrix.build_from)) || '' }}
+          cache-from: type=gha,scope=${{ matrix.addon }}-${{ matrix.arch }}
+          cache-to: type=gha,scope=${{ matrix.addon }}-${{ matrix.arch }},mode=max
 
   manifest:
     name: Publish ${{ matrix.addon }}
