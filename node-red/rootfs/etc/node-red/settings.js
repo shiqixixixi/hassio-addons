@@ -107,11 +107,13 @@ module.exports = {
     origin: [
       "https://lyy901.cn",
       "https://www.lyy901.cn",
-      "http://localhost:8080",       // 开发环境来源，生产可移除
       "https://wx.ityxx.cn",
       "https://dev-wx.ityxx.cn",
+      "https://wx.lyy901.cn",
+      "https://api.lyy901.cn",
+      "https://api.ityxx.cn",
       "http://10.10.10.100:8080",    // 开发环境来源，生产可移除
-      "https://wx.lyy901.cn"
+      "http://localhost:8080",       // 开发环境来源，生产可移除
     ],
     methods: "GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS",
     maxAge: 86400
